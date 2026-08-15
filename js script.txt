@@ -1,0 +1,71 @@
+
+document
+  .getElementById("bookingForm")
+  .addEventListener("submit", function (e) {
+
+    e.preventDefault();
+
+    const name =
+      document.getElementById("name").value;
+
+    const phone =
+      document.getElementById("phone").value;
+
+    const from =
+      document.getElementById("from").value;
+
+    const destination =
+      document.getElementById("destination").value;
+
+    const date =
+      document.getElementById("date").value;
+
+    const tripType =
+      document.getElementById("tripType").value;
+
+
+    const message =
+      `Hello Eeco Travels! ??\n\n` +
+
+      `I want to book a trip.\n\n` +
+
+      `Name: ${name}\n` +
+
+      `Phone: ${phone}\n` +
+
+      `From: ${from}\n` +
+
+      `Destination: ${destination}\n` +
+
+      `Date: ${date}\n` +
+
+      `Trip Type: ${tripType}\n\n` +
+
+      `I would like to claim the 25% OFF offer! ??`;
+
+
+    /*
+      CHANGE THIS NUMBER
+      TO YOUR WHATSAPP NUMBER.
+
+      Example:
+      919876543210
+    */
+
+    const whatsappNumber =
+      "91XXXXXXXXXX";
+
+
+    const whatsappURL =
+      "https://wa.me/" +
+      whatsappNumber +
+      "?text=" +
+      encodeURIComponent(message);
+
+
+    window.open(
+      whatsappURL,
+      "_blank"
+    );
+
+  });

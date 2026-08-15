@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Eeco Travels | 25% OFF</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="logo">?? Eeco Travels</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#trips">Trips</a>
+      <a href="#booking">Book Now</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+
+      <div class="offer">
+        ?? LIMITED TIME — 25% OFF ??
+      </div>
+
+      <h1>
+        Travel More.<br>
+        <span>Pay Less.</span>
+      </h1>
+
+      <p>
+        Comfortable and affordable Eeco car travel
+        for families, friends and groups.
+      </p>
+
+      <a href="#booking" class="btn">
+        ?? Book Your Trip
+      </a>
+
+      <a href="#trips" class="btn dark">
+        Explore Trips
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- FEATURES -->
+  <section class="features">
+
+    <div class="feature">
+      <div class="icon">??</div>
+      <h3>Comfortable Eeco</h3>
+      <p>Spacious and clean travel vehicle.</p>
+    </div>
+
+    <div class="feature">
+      <div class="icon">??</div>
+      <h3>25% OFF</h3>
+      <p>Special discount on selected trips.</p>
+    </div>
+
+    <div class="feature">
+      <div class="icon">???</div>
+      <h3>Safe Journey</h3>
+      <p>Experienced drivers and safe travel.</p>
+    </div>
+
+    <div class="feature">
+      <div class="icon">??</div>
+      <h3>Family Friendly</h3>
+      <p>Perfect for family and group trips.</p>
+    </div>
+
+  </section>
+
+
+  <!-- TRIPS -->
+  <section class="section" id="trips">
+
+    <div class="section-title">
+
+      <h2>?? Popular Trips</h2>
+
+      <p>
+        Choose your destination and start your adventure!
+      </p>
+
+    </div>
+
+
+    <div class="cards">
+
+      <!-- TRIP 1 -->
+      <div class="card">
+
+        <img
+          src="images/temple.jpg"
+          alt="Temple Tour">
+
+        <div class="card-content">
+
+          <h3>Temple Tour</h3>
+
+          <p>
+            Explore beautiful temples and local culture.
+          </p>
+
+          <div class="price">
+            <span class="old-price">
+              ?4,000
+            </span>
+
+            ?3,000
+          </div>
+
+          <a href="#booking" class="btn">
+            Book Now
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- TRIP 2 -->
+      <div class="card">
+
+        <img
+          src="images/mountain.jpg"
+          alt="Mountain Trip">
+
+        <div class="card-content">
+
+          <h3>Mountain Escape</h3>
+
+          <p>
+            Enjoy beautiful views and peaceful roads.
+          </p>
+
+          <div class="price">
+
+            <span class="old-price">
+              ?6,000
+            </span>
+
+            ?4,500
+
+          </div>
+
+          <a href="#booking" class="btn">
+            Book Now
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- TRIP 3 -->
+      <div class="card">
+
+        <img
+          src="images/beach.jpg"
+          alt="Beach Holiday">
+
+        <div class="card-content">
+
+          <h3>Beach Holiday</h3>
+
+          <p>
+            Relax by the sea and enjoy your holiday.
+          </p>
+
+          <div class="price">
+
+            <span class="old-price">
+              ?5,000
+            </span>
+
+            ?3,750
+
+          </div>
+
+          <a href="#booking" class="btn">
+            Book Now
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- 25% OFFER -->
+  <section class="offer-banner">
+
+    <h2>?? GET 25% OFF ??</h2>
+
+    <p>
+      Book your Eeco travel package today!
+    </p>
+
+    <a href="#booking" class="btn">
+      Claim Discount
+    </a>
+
+  </section>
+
+
+  <!-- BOOKING -->
+  <section class="booking" id="booking">
+
+    <div class="booking-box">
+
+      <h2>?? Book Your Eeco Trip</h2>
+
+      <form id="bookingForm">
+
+        <input
+          type="text"
+          id="name"
+          placeholder="Your Name"
+          required
+        >
+
+        <input
+          type="tel"
+          id="phone"
+          placeholder="Phone Number"
+          required
+        >
+
+        <input
+          type="text"
+          id="from"
+          placeholder="Starting Location"
+          required
+        >
+
+        <input
+          type="text"
+          id="destination"
+          placeholder="Destination"
+          required
+        >
+
+        <input
+          type="date"
+          id="date"
+          required
+        >
+
+        <select id="tripType" required>
+
+          <option value="">
+            Select Trip Type
+          </option>
+
+          <option>
+            One Way
+          </option>
+
+          <option>
+            Round Trip
+          </option>
+
+          <option>
+            Full Day Rental
+          </option>
+
+        </select>
+
+        <textarea
+          id="message"
+          placeholder="Additional requirements..."
+        ></textarea>
+
+        <button
+          class="submit"
+          type="submit"
+        >
+          ?? Send Booking Request
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer id="contact">
+
+    <h2>?? Eeco Travels</h2>
+
+    <p>
+      Your colorful journey starts here!
+    </p>
+
+    <p>
+      ?? +91 XXXXX XXXXX
+      &nbsp; | &nbsp;
+      ?? hello@eecotravels.com
+    </p>
+
+    <p class="copyright">
+      © 2026 Eeco Travels. All Rights Reserved.
+    </p>
+
+  </footer>
+
+
+  <script src="js/script.js"></script>
+
+</body>
+
+</html>
